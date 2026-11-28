@@ -3,11 +3,6 @@
 
 ## Hi 👋, I'm Gustav Uwe, a developer aiming to acquire maximum knowledge!
 
-### 🔭 Objectives
-Grow as a person and as a developer, building innovative and efficient applications
-
-### 💻 I’m looking for
-looking for projects that both gain experience and the maximum knowledge
 
 
 <div align="center">
