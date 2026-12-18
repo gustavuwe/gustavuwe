@@ -1,9 +1,7 @@
 ### Gustav Uwe
 
-Software engineer focused on backend architecture, high-throughput systems, and databases (TypeScript, Node.js, PostgreSQL, Redis, gRPC).
+Software engineer working with TypeScript, Node.js, PostgreSQL, and Redis. Interested in backend architecture, databases, and systems.
 
-Currently building backend infrastructure projects and writing/recording technical breakdowns on system design and performance.
-
-- **YouTube:** [Channel](https://www.youtube.com/@Gustav.Junghans)
 - **LinkedIn:** [gustav-junghans](https://linkedin.com/in/gustav-junghans-566b1b222)
-- **Email:** seuemail@dominio.com
+- **YouTube:** [Channel]([LINK_DO_CANAL](https://www.youtube.com/@Gustav.Junghans))
+- **Email:** seuemail@gmail.com
