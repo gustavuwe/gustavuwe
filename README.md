@@ -1,23 +1,9 @@
+### Gustav Uwe
 
+Software engineer focused on backend architecture, high-throughput systems, and databases (TypeScript, Node.js, PostgreSQL, Redis, gRPC).
 
+Currently building backend infrastructure projects and writing/recording technical breakdowns on system design and performance.
 
-## Hi 👋, I'm Gustav Uwe
-
-im just a software engineer building good ideas
-
-wanna reach me? send me an email
-
-<!--
-**gustavuwe/gustavuwe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **YouTube:** [Channel](https://www.youtube.com/@Gustav.Junghans)
+- **LinkedIn:** [gustav-junghans](https://linkedin.com/in/gustav-junghans-566b1b222)
+- **Email:** seuemail@dominio.com
