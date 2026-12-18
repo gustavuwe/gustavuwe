@@ -4,4 +4,4 @@ Software engineer working with TypeScript, Node.js, PostgreSQL, and Redis. Inter
 
 - **LinkedIn:** [gustav-junghans](https://linkedin.com/in/gustav-junghans-566b1b222)
 - **YouTube:** [Channel](https://www.youtube.com/@Gustav.Junghans)
-- **Email:** seuemail@gmail.com
+- **Email:** gustavuwe.123@gmail.com
